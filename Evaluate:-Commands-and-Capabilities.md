@@ -9,3 +9,44 @@ cdk evaluate
 
 ## Output
 ![](https://static.cdxy.me/20201124174954_ifNoct_Screenshot.jpeg)
+
+## Configuration
+
+Edit this file and rebuild CDK.
+https://github.com/Xyntax/CDK/blob/main/conf/evaluate_conf.go
+
+```
+// check useful linux commands in container
+var LinuxCommandChecklist = []string{
+	"curl",
+	"wget",
+	"nc",
+	"netcat",
+	"kubectl",
+	"docker",
+	"find",
+	"ps",
+	"java",
+	"python",
+	"python3",
+	"php",
+	"node",
+	"npm",
+	"apt",
+	"yum",
+	"dpkg",
+	"nginx",
+	"httpd",
+	"apache",
+	"apache2",
+	"ssh",
+	"mysql",
+	"mysql-client",
+	"git",
+	"svn",
+	"vi",
+	"capsh",
+	"mount",
+	"fdisk",
+}
+```
