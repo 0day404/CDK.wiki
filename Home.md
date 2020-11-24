@@ -19,17 +19,15 @@ cdk evaluate [--full]
 
 |类别|功能|已支持|用例|
 |---|---|---|---|
-|信息收集|os基础指纹|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-System-Info|
-|信息收集|容器内可用的capabilities|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities|
-|信息收集|容器内可用的linux命令|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities|
-|信息收集|mount到容器中的目录|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-Mounts|
-|信息收集|env中的敏感服务|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-Services|
-|信息收集|进程中的敏感服务|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-Services|
-|信息收集|本地敏感文件扫描|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files|
-|信息收集|K8s api-server信息|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-API-Server|
-|信息收集|K8s service-account信息|✔|https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-Service-Account|
-|信息收集|本地敏感文件扫描|✔||
-|漏洞扫描|集成-版本比对|||
+|信息收集|os基础指纹|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-System-Info)|
+|信息收集|容器内可用的capabilities|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities)|
+|信息收集|容器内可用的linux命令|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities)|
+|信息收集|mount到容器中的目录|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Mounts)|
+|信息收集|env中的敏感服务|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
+|信息收集|进程中的敏感服务|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
+|信息收集|本地敏感文件扫描|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
+|信息收集|K8s api-server信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-API-Server)|
+|信息收集|K8s service-account信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-Service-Account)|
 
 run模块——执行指定的脚本（插件化维护poc/exp）
 
@@ -43,12 +41,12 @@ cdk run <script-name> [options]
 |逃逸|docker-runc CVE-2019-5736||||
 |逃逸|dirtycow CVE-2016-5159||||
 |逃逸|CVE-2017-7308||||
-|逃逸|docker.sock PoC (DIND attack)|docker-sock-check|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-check|
-|逃逸|docker.sock 部署后门镜像|docker-sock-deploy|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-deploy|
-|逃逸|device逃逸|mount-disk|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-mount-disk|
-|逃逸|cgroups逃逸|mount-cgroup|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup|
-|逃逸|procfs逃逸|mount-procfs|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs|
-|逃逸|ptrace逃逸检测|check-ptrace|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-check-ptrace|
+|逃逸|docker.sock PoC (DIND attack)|docker-sock-check|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-check)|
+|逃逸|docker.sock 部署后门镜像|docker-sock-deploy|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-deploy)|
+|逃逸|device逃逸|mount-disk|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-disk)|
+|逃逸|cgroups逃逸|mount-cgroup|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup)|
+|逃逸|procfs逃逸|mount-procfs|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs)|
+|逃逸|ptrace逃逸检测|check-ptrace|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-check-ptrace)|
 |横向移动|本地K8s service account利用||||
 |横向移动|攻击K8s api-server||||
 |横向移动|K8s kubelet利用||||
@@ -56,8 +54,8 @@ cdk run <script-name> [options]
 |横向移动|K8s helm利用||||
 |横向移动|K8s etcd利用||||
 |横向移动|攻击私有镜像库||||
-|远程控制|反弹shell|reverse-shell|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-reverse-shell|
-|信息窃取|代码库AK扫描|ak-leakage|✔|https://github.com/Xyntax/CDK/wiki/Exploit:-ak-leakage|
+|远程控制|反弹shell|reverse-shell|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-reverse-shell)|
+|信息窃取|代码库AK扫描|ak-leakage|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-ak-leakage)|
 |信息窃取|K8s secrets dump||||
 |信息窃取|K8s config dump||||
 |持久化|webshell植入||||
