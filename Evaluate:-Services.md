@@ -9,3 +9,16 @@ cdk evaluate
 
 # Output
 ![](https://static.cdxy.me/20201124174158_FCmAEO_Screenshot.jpeg)
+
+# Configuration
+
+Edit this file and rebuild CDK. https://github.com/Xyntax/CDK/blob/main/conf/evaluate_conf.go
+
+```
+// match ENV to find useful service
+var SensitiveEnvRegex = "(?i)\\bssh_|k8s|kubernetes|docker|gopath"
+
+// match process name to find useful service
+var SensitiveProcessRegex = "(?i)ssh|ftp|http|tomcat|nginx|engine|php|java|python|perl|ruby|kube|docker|\\bgo\\b"
+
+```
