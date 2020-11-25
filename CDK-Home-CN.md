@@ -1,6 +1,6 @@
 # CDK - Zero Dependency Docker/K8s Penetration Toolkit
 
-简体中文 ｜ [English](https://github.com/Xyntax/CDK/README_EN.md)
+简体中文 ｜ [English](https://github.com/Xyntax/CDK/wiki)
 
 ## 免责声明
 
