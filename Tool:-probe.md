@@ -4,6 +4,8 @@
 
 Custom TCP IP/Port scan.
 
+See also : https://github.com/Xyntax/CDK/wiki/Exploit:-service-probe
+
 
 ## Usage
 
