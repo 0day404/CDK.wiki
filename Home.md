@@ -62,6 +62,7 @@ cdk run <script-name> [options]
 |Escaping|Cgroups Escaping|mount-cgroup|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup)|
 |Escaping|Procfs Escaping|mount-procfs|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs)|
 |Escaping|Ptrace Escaping PoC|check-ptrace|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-check-ptrace)|
+|Discovery|K8s Component Probe|service-probe|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-service-probe)|
 |Lateral Movement|K8s Service Account Control||||
 |Lateral Movement|Attack K8s api-server||||
 |Lateral Movement|Attack K8s Kubelet||||
@@ -71,8 +72,8 @@ cdk run <script-name> [options]
 |Lateral Movement|Attack Private Docker Registry||||
 |Remote Control|Reverse Shell|reverse-shell|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-reverse-shell)|
 |Credential Access|Access Key Scanning|ak-leakage|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-ak-leakage)|
-|Credential Access|Dump K8s Secrets||||
-|Credential Access|Dump K8s Config||||
+|Credential Access|Dump K8s Secrets|k8s-secret-dump|✔||
+|Credential Access|Dump K8s Config|k8s-configmap-dump|✔||
 |Persistence|Deploy WebShell||||
 |Persistence|Deploy Backdoor Pod||||
 |Persistence|Deploy Shadow K8s api-server||||
@@ -94,11 +95,11 @@ cdk ps
 |ps|Process Information|✔||
 |ifconfig|Network Information|✔||
 |vi|Edit Files|✔||
-|kcurl|Request to K8s api-server|||
+|kcurl|Request to K8s api-server|✔||
 |dcurl|Request to Docker HTTP API|||
-|ucurl|Request to Docker Unix Socket|||
+|ucurl|Request to Docker Unix Socket|✔||
 |rcurl|Request to Docker Registry API|||
-|probe|IP/Port Scanning|||
+|probe|IP/Port Scanning|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-probe)|
 
 ## Installation
 Drop executable files into target container and start testing.
