@@ -11,5 +11,7 @@ cdk vi <file>
 ```
 
 # Example
-![](https://static.cdxy.me/20201130095302_VR6TH4_Screenshot.jpeg)
+  
+![](https://static.cdxy.me/20201130095302_VR6TH4_Screenshot.jpeg)  
+  
 ![](https://static.cdxy.me/20201130095244_a605Qa_Screenshot.jpeg)
