@@ -12,6 +12,44 @@ CDK is an open-sourced container penetration toolkit, designed for offering stab
 
 Currently still under development, submit [issues](https://github.com/Xyntax/CDK/issues) or mail <i@cdxy.me> if you need any help. 
 
+## Installation
+Drop executable files into target container and start testing.
+
+https://github.com/Xyntax/CDK/tree/main/release
+
+## Usage
+```
+Container DucK
+Zero-dependency docker/k8s penetration toolkit by <i@cdxy.me>
+Find tutorial, configuration and use-case in https://github.com/Xyntax/CDK/wiki
+
+Usage:
+  cdk evaluate [--full]
+  cdk run (--list | <exploit> [<args>...])
+  cdk <tool> [<args>...]
+
+Evaluate:
+  cdk evaluate                              Gather information to find weekness inside container.
+  cdk evaluate --full                       Enable file scan during information gathering.
+
+Exploit:
+  cdk run --list                            List all available exploits.
+  cdk run <exploit> [<args>...]             Run single exploit, docs in https://github.com/Xyntax/CDK/wiki
+
+Tool:
+  vi <file>                                 Edit files in container like "vi" command.
+  ps                                        Show process information like "ps -ef" command.
+  nc [options]                              Create TCP tunnel.
+  ifconfig                                  Show network information.
+  kcurl	(get|post) <url> <data>             Make request to K8s api-server.
+  ucurl (get|post) <socket> <uri> <data>    Make request to docker unix socket.
+  probe <ip> <port> <parallel> <timeout-ms> TCP port scan, example: cdk probe 10.0.1.0-255 80,8080-9443 50 1000
+
+Options:
+  -h --help     Show this help msg.
+  -v --version  Show version.
+```
+
 ## Features
 
 CDK have three modules:
@@ -91,20 +129,15 @@ cdk ps
 
 |Command|Description|Supported|Usage/Example|
 |---|---|---|---|
-|nc|TCP Tunnel|✔||
-|ps|Process Information|✔||
-|ifconfig|Network Information|✔||
-|vi|Edit Files|✔||
-|kcurl|Request to K8s api-server|✔||
+|nc|TCP Tunnel|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-nc)|
+|ps|Process Information|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ps)|
+|ifconfig|Network Information|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ifconfig)|
+|vi|Edit Files|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-vi)|
+|kcurl|Request to K8s api-server|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-kcurl)|
 |dcurl|Request to Docker HTTP API|||
-|ucurl|Request to Docker Unix Socket|✔||
+|ucurl|Request to Docker Unix Socket|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ucurl)|
 |rcurl|Request to Docker Registry API|||
 |probe|IP/Port Scanning|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-probe)|
-
-## Installation
-Drop executable files into target container and start testing.
-
-https://github.com/Xyntax/CDK/tree/main/release
 
 ## TODO
 
