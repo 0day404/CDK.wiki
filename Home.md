@@ -116,7 +116,7 @@ cdk run <script-name> [options]
 |Persistence|Deploy WebShell||||
 |Persistence|Deploy Backdoor Pod||||
 |Persistence|Deploy Shadow K8s api-server||||
-|Persistence|Deploy K8s Cronbob||||
+|Persistence|Deploy K8s CronJob||||
 |Defense Evasion|Disable K8s Audit||||
 
 
