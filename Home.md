@@ -3,6 +3,7 @@
 English | [简体中文](https://github.com/Xyntax/CDK/wiki/CDK-Home-CN)
 
 ## Legal Disclaimer
+
 Usage of CDK for attacking targets without prior mutual consent is illegal.
 CDK is for security testing purposes only.
 
@@ -13,9 +14,10 @@ CDK is an open-sourced container penetration toolkit, designed for offering stab
 Currently still under development, submit [issues](https://github.com/Xyntax/CDK/issues) or mail <i@cdxy.me> if you need any help. 
 
 ## Installation
-Drop executable files into target container and start testing.
 
-https://github.com/Xyntax/CDK/tree/main/release
+Download latest release in: https://github.com/Xyntax/CDK/releases/
+
+Drop executable files into target container and start testing.
 
 ## Usage
 ```
