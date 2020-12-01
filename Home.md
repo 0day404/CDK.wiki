@@ -77,6 +77,7 @@ This command will run the scripts below without local file scanning, using `--fu
 |Information Gathering|Sensitive local files|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
 |Discovery|K8s api-server info|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-API-Server)|
 |Discovery|K8s service-account info|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-Service-Account)|
+|Discovery|Cloud Provider Metadata API|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Cloud-Provider-Metadata-API)|
 
 ### Exploit Module
 
