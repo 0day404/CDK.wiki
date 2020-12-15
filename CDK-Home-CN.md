@@ -2,6 +2,8 @@
 
 简体中文 ｜ [English](https://github.com/Xyntax/CDK/wiki)
 
+![png](https://static.cdxy.me/20201203170308_NwzGiT_Screenshot.jpeg)
+
 ## 免责声明
 
 未经授权许可使用CDK攻击目标是非法的。
@@ -14,6 +16,45 @@ CDK是一款为容器环境定制的渗透测试工具，在已攻陷的容器�
 
 目前仍在施工中，欢迎 [反馈](https://github.com/Xyntax/CDK/issues) 及建议 <i@cdxy.me>。 
 
+## 下载
+将可执行文件投递到已攻入的容器内部开始使用
+
+https://github.com/Xyntax/CDK/tree/main/release
+
+
+## 使用方法
+```
+Container DucK
+Zero-dependency docker/k8s penetration toolkit by <i@cdxy.me>
+Find tutorial, configuration and use-case in https://github.com/Xyntax/CDK/wiki
+
+Usage:
+  cdk evaluate [--full]
+  cdk run (--list | <exploit> [<args>...])
+  cdk <tool> [<args>...]
+
+Evaluate:
+  cdk evaluate                              Gather information to find weekness inside container.
+  cdk evaluate --full                       Enable file scan during information gathering.
+
+Exploit:
+  cdk run --list                            List all available exploits.
+  cdk run <exploit> [<args>...]             Run single exploit, docs in https://github.com/Xyntax/CDK/wiki
+
+Tool:
+  vi <file>                                 Edit files in container like "vi" command.
+  ps                                        Show process information like "ps -ef" command.
+  nc [options]                              Create TCP tunnel.
+  ifconfig                                  Show network information.
+  kcurl	(get|post) <url> <data>             Make request to K8s api-server.
+  ucurl (get|post) <socket> <uri> <data>    Make request to docker unix socket.
+  probe <ip> <port> <parallel> <timeout-ms> TCP port scan, example: cdk probe 10.0.1.0-255 80,8080-9443 50 1000
+
+Options:
+  -h --help     Show this help msg.
+  -v --version  Show version.
+```
+
 ## 功能
 
 CDK包括三个功能模块
@@ -22,91 +63,98 @@ CDK包括三个功能模块
 2. Exploit: 提供容器逃逸、持久化、横向移动等利用方式。
 3. Tool: 修复渗透过程中常用的linux命令以及与Docker/K8s API交互的命令。
 
-### Evaluate Module
+### Evaluate 模块
 
 Usage 
 ```
 cdk evaluate [--full]
 ```
-该命令默认将执行下表中除"本地文件扫描"以外的全部探测组件，使用`--full`参数开启本地文件扫描。
+用于本地信息收集，寻找可用的逃逸点，使用 `--full` 参数时会包含本地文件扫描。
 
-|阶段|组件|已支持|用例|
+检测项
+
+|Tactics|Script|Supported|Usage/Example|
 |---|---|---|---|
-|本地信息收集|os基础指纹|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-System-Info)|
-|本地信息收集|容器内可用的capabilities|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities)|
-|本地信息收集|容器内可用的linux命令|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities)|
-|本地信息收集|mount到容器中的目录|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Mounts)|
-|本地信息收集|env中的敏感信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
-|本地信息收集|进程中的敏感服务|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
-|本地信息收集|本地敏感文件|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
-|网络探测|K8s api-server信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-API-Server)|
-|网络探测|K8s service-account信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-Service-Account)|
+|Information Gathering|OS Basic Info|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-System-Info)|
+|Information Gathering|Available Capabilities|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities)|
+|Information Gathering|Available Linux Commands|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Commands-and-Capabilities)|
+|Information Gathering|Mounts|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Mounts)|
+|Information Gathering|Net Namespace|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Net-Namespace)|
+|Information Gathering|Sensitive ENV|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
+|Information Gathering|Sensitive Process|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
+|Information Gathering|Sensitive Local Files|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
+|Discovery|K8s Api-server Info|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-API-Server)|
+|Discovery|K8s Service-account Info|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-Service-Account)|
+|Discovery|Cloud Provider Metadata API|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Cloud-Provider-Metadata-API)|
 
-### Exploit Module
+### Exploit 模块
 
-列举全部exploit
+列举全部exp
 ```
 cdk run --list
 ```
 
-执行指定的exploit
+执行指定的exp
 ```
 cdk run <script-name> [options]
 ```
 
-|阶段|组件|调用名|已支持|用例|
+列表
+
+|Tactic|Technique|CDK Exploit Name|Supported|Doc|
 |---|---|---|---|---|
-|逃逸|docker-runc CVE-2019-5736||||
-|逃逸|dirtycow CVE-2016-5159||||
-|逃逸|docker.sock PoC (DIND attack)|docker-sock-check|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-check)|
-|逃逸|docker.sock 部署后门镜像|docker-sock-deploy|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-deploy)|
-|逃逸|设备挂载逃逸|mount-disk|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-disk)|
-|逃逸|共享cgroups逃逸|mount-cgroup|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup)|
-|逃逸|挂载procfs逃逸|mount-procfs|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs)|
-|逃逸|ptrace逃逸PoC|check-ptrace|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-check-ptrace)|
-|横向移动|K8s Service Account投递指令||||
-|横向移动|攻击K8s api-server||||
-|横向移动|攻击K8s Kubelet||||
-|横向移动|攻击K8s Dashboard||||
-|横向移动|攻击K8s Helm||||
-|横向移动|攻击K8s Etcd||||
-|横向移动|攻击Docker私有镜像库||||
-|远程控制|反弹Shell|reverse-shell|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-reverse-shell)|
-|凭证窃取|AK泄露扫描|ak-leakage|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-ak-leakage)|
-|凭证窃取|下载K8s Secrets||||
-|凭证窃取|下载K8s Config||||
-|持久化|部署WebShell||||
-|持久化|部署后门K8s Pod||||
-|持久化|部署影子K8s api-server||||
-|持久化|部署K8s Cronbob||||
-|检测躲避|清理K8s审计日志||||
+|Escaping|docker-runc CVE-2019-5736|runc-pwn|✔||
+|Escaping|docker-cp CVE-2019-14271||||
+|Escaping|containerd-shim CVE-2020-15257|shim-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-shim-pwn)|
+|Escaping|dirtycow CVE-2016-5159||||
+|Escaping|docker.sock PoC (DIND attack)|docker-sock-check|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-check)|
+|Escaping|docker.sock Backdoor Image Deploy|docker-sock-deploy|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-deploy)|
+|Escaping|Device Mount Escaping|mount-disk|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-disk)|
+|Escaping|Cgroups Escaping|mount-cgroup|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup)|
+|Escaping|Procfs Escaping|mount-procfs|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs)|
+|Escaping|Ptrace Escaping PoC|check-ptrace|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-check-ptrace)|
+|Discovery|K8s Component Probe|service-probe|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-service-probe)|
+|Lateral Movement|K8s Service Account Control||||
+|Lateral Movement|Attack K8s api-server||||
+|Lateral Movement|Attack K8s Kubelet||||
+|Lateral Movement|Attack K8s Dashboard||||
+|Lateral Movement|Attack K8s Helm||||
+|Lateral Movement|Attack K8s Etcd||||
+|Lateral Movement|Attack Private Docker Registry||||
+|Remote Control|Reverse Shell|reverse-shell|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-reverse-shell)|
+|Credential Access|Access Key Scanning|ak-leakage|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-ak-leakage)|
+|Credential Access|Dump K8s Secrets|k8s-secret-dump|✔||
+|Credential Access|Dump K8s Config|k8s-configmap-dump|✔||
+|Persistence|Deploy WebShell||||
+|Persistence|Deploy Backdoor Pod||||
+|Persistence|Deploy Shadow K8s api-server||||
+|Persistence|Deploy K8s CronJob||||
+|Defense Evasion|Disable K8s Audit||||
 
 
-### Tool Module
+### Tool 模块
 
-修复部分Linux命令，提供一些API访问工具，参数略有不同详见用例文档。
+还原部分常用的Linux命令，解决容器环境缩减的问题。参数略有不同，详见下面文档链接：
 
-Usage
 ```
-cdk <command> [options]
+cdk nc [options]
+cdk ps
 ```
 
-|命令|描述|已支持|用例|
+列表
+
+|Command|Description|Supported|Usage/Example|
 |---|---|---|---|
-|nc|TCP传输|✔||
-|ps|进程信息|✔||
-|ifconfig|网络信息|✔||
-|vi|文件编辑|✔||
-|kcurl|访问K8s api-server|||
-|dcurl|访问Docker HTTP API|||
-|ucurl|访问Docker Unix Socket|||
-|rcurl|访问Docker Registry API|||
-|probe|IP/端口扫描|||
+|nc|TCP Tunnel|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-nc)|
+|ps|Process Information|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ps)|
+|ifconfig|Network Information|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ifconfig)|
+|vi|Edit Files|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-vi)|
+|kcurl|Request to K8s api-server|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-kcurl)|
+|dcurl|Request to Docker HTTP API|||
+|ucurl|Request to Docker Unix Socket|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ucurl)|
+|rcurl|Request to Docker Registry API|||
+|probe|IP/Port Scanning|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-probe)|
 
-## 下载
-将可执行文件投递到已攻入的容器内部开始使用
-
-https://github.com/Xyntax/CDK/tree/main/release
 
 ## TODO
 
