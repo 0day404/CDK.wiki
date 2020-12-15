@@ -158,7 +158,7 @@ cdk ps
 
 ## TODO
 
-1. echo load便于通过web RCE植入CDK
+1. echo loader便于通过web RCE植入CDK
 2. EDR检测对抗
 3. 条件编译
 4. 开发文档
