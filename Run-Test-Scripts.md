@@ -16,7 +16,7 @@ cd CDK-deploy-test
 pip install -r requirements.txt
 ```
 
-## Configurate
+## Config
 Edit lib/conf.py add your test server addr and local sourcecode dir.
 ```
 class SERVER: # your remote server for test
