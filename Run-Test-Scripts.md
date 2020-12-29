@@ -42,6 +42,9 @@ class CDK:
 python main.py
 ```
 
+codes:
+```
 /lib/conf.py : for configuration  
 /lib/remote_action: control remote server to run CDK commands.  
 /main.py : entry, with all test commands and excepted outputs.  
+```
