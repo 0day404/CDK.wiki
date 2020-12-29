@@ -8,7 +8,7 @@ This script helps to simulate a victim container in remote host, build CDK sourc
 
 ## Install Requirements
 
-* Local: Python3.6
+* Local: Python3.6+
 * Remote Test Server: Linux with docker installed.
 
 ```
