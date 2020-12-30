@@ -1,6 +1,6 @@
 # Run Test in Containers
 
-Most of CDK functions are designed to run inside containers with different privileges.  
+Most of CDK functions are designed to run inside containers/pods with different privileges.  
   
  https://github.com/Xyntax/CDK/tree/main/test 
 
@@ -8,8 +8,8 @@ This script helps to simulate a victim container in remote host, build CDK sourc
 
 ## Install Requirements
 
-* Local: Python3.6+
-* Remote Test Server: Linux with docker installed.
+* Local requirement: Python3.6+, configured kubectl with cluster-admin privilege
+* Remote Test Server: Linux with docker installed, K8s cluster
 
 ```
 cd CDK-deploy-test
@@ -39,12 +39,13 @@ class CDK:
 
 ## Run Test
 ```
-python main.py
+python test_main.py
 ```
 
 codes:
 ```
 /lib/conf.py : for configuration  
-/lib/remote_action: control remote server to run CDK commands.  
-/main.py : entry, with all test commands and excepted outputs.  
+/lib/ssh_remote_action.py: control remote server to run CDK commands.  
+/lib/k8s_remote_action.py: control remote k8s cluster to run CDK commands. 
+/test_main.py : entry, with all test commands and excepted outputs.  
 ```
