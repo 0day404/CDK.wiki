@@ -147,6 +147,7 @@ cdk ps
 |ucurl|Request to Docker Unix Socket|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ucurl)|
 |rcurl|Request to Docker Registry API|||
 |probe|IP/Port Scanning|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-probe)|
+|kproxy|proxy for remote kubectl|||
 
 ## Developer Docs
 
