@@ -46,7 +46,14 @@ spec:
     name: container
 ```
   
-this is the pod you want to deploy, first you can run local kubectl to get request params.  
+this is the pod you want to deploy, first you can run local kubectl to get JSON request params.  
+
+```
+kubectl create -f ubuntu.yaml --edit -o json
+```
+
+Another way to translate any kubectl commands to JSON data is using `--v` param.  
+For example we dump request data in this case:  
   
 ```
 kubectl apply -f ubuntu.yaml --v=8
