@@ -4,6 +4,13 @@ Exploit CVE-2020-8554: Man in the middle using ExternalIPs.
 
 K8s中间人攻击(CVE-2020-8554)
 
+注经测试并于K8S官方确认，该漏洞只影响部分CNI插件和网络模式，以下为测试成功的场景：
+1. 部分CNI + Iptables 可劫持 POD network
+2. 部分CNI + IPVS 可劫持 可劫持 NODE network
+3. Global Router + IPVS 可劫持 可劫持 NODE network
+
+因此在 minikube 里可能无法复现。
+
 See more in https://unit42.paloaltonetworks.com/cve-2020-8554/
 
 ## Usage
