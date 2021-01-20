@@ -82,7 +82,7 @@ cdk evaluate [--full]
 |本地信息收集|环境变量|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
 |本地信息收集|敏感服务|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
 |本地信息收集|敏感目录及文件|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
-|本地信息收集|kube-proxy边界绕过(CVE-2020-8558)|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
+|本地信息收集|kube-proxy边界绕过(CVE-2020-8558)|✔||
 |网络探测|K8s Api-server信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-API-Server)|
 |网络探测|K8s Service-account信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-Service-Account)|
 |网络探测|云厂商Metadata API|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Cloud-Provider-Metadata-API)|
