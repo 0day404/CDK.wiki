@@ -82,6 +82,7 @@ cdk evaluate [--full]
 |本地信息收集|环境变量|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
 |本地信息收集|敏感服务|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Services)|
 |本地信息收集|敏感目录及文件|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
+|本地信息收集|kube-proxy边界绕过(CVE-2020-8558)|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Sensitive-Files)|
 |网络探测|K8s Api-server信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-API-Server)|
 |网络探测|K8s Service-account信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-K8s-Service-Account)|
 |网络探测|云厂商Metadata API|✔|[link](https://github.com/Xyntax/CDK/wiki/Evaluate:-Cloud-Provider-Metadata-API)|
@@ -103,9 +104,7 @@ cdk run <script-name> [options]
 |类别|功能|调用名|已支持|文档|
 |---|---|---|---|---|
 |容器逃逸|docker-runc CVE-2019-5736|runc-pwn|✔||
-|容器逃逸|docker-cp CVE-2019-14271||||
 |容器逃逸|containerd-shim CVE-2020-15257|shim-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-shim-pwn)|
-|容器逃逸|dirtycow CVE-2016-5159||||
 |容器逃逸|docker.sock逃逸PoC(docker-in-docker)|docker-sock-check|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-check)|
 |容器逃逸|docker.sock部署恶意镜像|docker-sock-deploy|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-deploy)|
 |容器逃逸|挂载逃逸(特权容器)|mount-disk|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-disk)|
@@ -114,13 +113,6 @@ cdk run <script-name> [options]
 |容器逃逸|Ptrace逃逸PoC|check-ptrace|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-check-ptrace)|
 |网络探测|K8s组件探测|service-probe|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-service-probe)|
 |信息收集|检查和获取Istio元信息|istio-check|✔|[link](https://github.com/cdk-team/CDK/wiki/Exploit:-check-istio)|
-|横向移动|K8s Service Account下发指令||||
-|横向移动|攻击K8s api-server||||
-|横向移动|攻击K8s Kubelet||||
-|横向移动|攻击K8s Dashboard||||
-|横向移动|攻击K8s Helm||||
-|横向移动|攻击K8s Etcd||||
-|横向移动|攻击私有镜像库||||
 |远程控制|反弹shell|reverse-shell|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-reverse-shell)|
 |信息窃取|扫描AK及API认证凭据|ak-leakage|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-ak-leakage)|
 |信息窃取|窃取K8s Secrets|k8s-secret-dump|✔|[link](https://github.com/cdk-team/CDK/wiki/Exploit:-k8s-secret-dump)|
@@ -128,9 +120,8 @@ cdk run <script-name> [options]
 |持久化|部署WebShell||||
 |持久化|部署后门Pod|k8s-backdoor-daemonset|✔|[link](https://github.com/cdk-team/CDK/wiki/Exploit:-k8s-backdoor-daemonset)|
 |持久化|部署影子K8s api-server|k8s-shadow-apiserver|✔|[link](https://github.com/cdk-team/CDK/wiki/Exploit:-k8s-shadow-apiserver)|
-|持久|K8s MITM攻击(CVE-2020-8554)|k8s-mitm-clusterip|✔|[link](https://github.com/cdk-team/CDK/wiki/Evaluate:-k8s-mitm-clusterip)|
+|持久化|K8s MITM攻击(CVE-2020-8554)|k8s-mitm-clusterip|✔|[link](https://github.com/cdk-team/CDK/wiki/Evaluate:-k8s-mitm-clusterip)|
 |持久化|部署K8s CronJob||||
-|躲避防御|K8s审计日志清理||||
 
 ### Tool 模块
 
