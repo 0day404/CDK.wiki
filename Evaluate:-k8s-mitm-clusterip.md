@@ -33,7 +33,7 @@ port: target remote PORT to hijack traffic.
 
 ## Example
 
-deploy image ubuntu in the cluster to hijack outgoing traffic to 9.9.9.9:80  
+deploy image ubuntu in the cluster to hijack outgoing traffic towards 9.9.9.9:80  
   
 ```
 ./cdk run k8s-mitm-clusterip default ubuntu 9.9.9.9 80
