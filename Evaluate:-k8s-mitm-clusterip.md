@@ -15,7 +15,7 @@ See more in https://unit42.paloaltonetworks.com/cve-2020-8554/
 
 ## Usage
 
-First it will deploy <image> in cluster, then create a service to hijack cluster traffic send to remote <ip>:<port>
+First it will deploy `<image>` in cluster, then create a service to hijack cluster traffic intended to send to remote <ip>:<port>
 
 ```
 cdk run k8s-mitm-clusterip (default|anonymous|<service-account-token-path>) <image> <ip> <port>
