@@ -111,6 +111,7 @@ cdk run <script-name> [options]
 |容器逃逸|Cgroup逃逸(特权容器)|mount-cgroup|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup)|
 |容器逃逸|Procfs目录挂载逃逸|mount-procfs|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs)|
 |容器逃逸|Ptrace逃逸PoC|check-ptrace|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-check-ptrace)|
+|容器逃逸|重写Cgroup以访问设备|rewrite-cgroup-devices|✔|[link](https://github.com/cdk-team/CDK/wiki/Exploit:-rewrite-cgroup-devices)|
 |网络探测|K8s组件探测|service-probe|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-service-probe)|
 |信息收集|检查和获取Istio元信息|istio-check|✔|[link](https://github.com/cdk-team/CDK/wiki/Exploit:-check-istio)|
 |远程控制|反弹shell|reverse-shell|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-reverse-shell)|
