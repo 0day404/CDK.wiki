@@ -149,6 +149,38 @@ cdk ps
 |probe|IP/端口扫描|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-probe)|
 |kproxy|kubectl代理转发|||
 
+### 反馈及贡献代码
+
+首先感谢您花费时间来使CDK变得更好用👍
+
+Bug反馈、建议以及代码提交，您的Github ID会下以下致谢列表披露：
+
+* https://github.com/cdk-team/CDK/blob/main/thanks.md
+
+#### Bug反馈
+
+请提交在[GitHub Issues](https://github.com/cdk-team/CDK/issues)中，提供当前的CDK版本、报错信息或截图、能够复现这个问题的环境并详细描述您的复现步骤。
+
+#### 功能建议
+
+在[GitHub Discussions](https://github.com/cdk-team/CDK/discussions)中您可以畅所欲言，同开发人员讨论您想要的功能。
+
+#### 代码提交
+
+请通过[PR](https://github.com/cdk-team/CDK/pulls)提交您的代码，并包含如下信息：
+
+修复Bug或增强代码健壮性：
+
+* 提供当前的CDK版本、报错信息或截图、能够复现这个问题的环境并详细描述您的复现步骤。
+* 请提供Bug修复前以及修复后的截图或日志对比。
+
+增加功能或新的evaluate/exploit插件：
+
+* 描述其应用场景，解决的问题。
+* 请描述如何构建一个漏洞环境供我们评估代码与集成测试。
+* 新功能使用时的截图或日志。
+* 如果您在提交一个evaluate/exploit插件，请在PR的信息中加入使用文档，[文档示例](https://github.com/cdk-team/CDK/wiki/Exploit:-docker-sock-deploy)
+
 ## TODO
 
 1. echo loader便于通过web RCE植入CDK
