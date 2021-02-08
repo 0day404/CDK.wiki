@@ -107,7 +107,7 @@ cdk run <script-name> [options]
 |容器逃逸|containerd-shim CVE-2020-15257|shim-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-shim-pwn)|
 |容器逃逸|docker.sock逃逸PoC(docker-in-docker)|docker-sock-check|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-check)|
 |容器逃逸|docker.sock命令执行|docker-sock-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-pwn)|
-|容器逃逸|Docker API(2375)命令执行|docker-sock-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-api-pwn)|
+|容器逃逸|Docker API(2375)命令执行|docker-api-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-api-pwn)|
 |容器逃逸|挂载逃逸(特权容器)|mount-disk|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-disk)|
 |容器逃逸|Cgroup逃逸(特权容器)|mount-cgroup|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup)|
 |容器逃逸|Procfs目录挂载逃逸|mount-procfs|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs)|
