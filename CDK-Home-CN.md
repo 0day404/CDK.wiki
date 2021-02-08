@@ -106,7 +106,8 @@ cdk run <script-name> [options]
 |容器逃逸|docker-runc CVE-2019-5736|runc-pwn|✔||
 |容器逃逸|containerd-shim CVE-2020-15257|shim-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-shim-pwn)|
 |容器逃逸|docker.sock逃逸PoC(docker-in-docker)|docker-sock-check|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-check)|
-|容器逃逸|docker.sock部署恶意镜像|docker-sock-deploy|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-deploy)|
+|容器逃逸|docker.sock命令执行|docker-sock-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-sock-pwn)|
+|容器逃逸|Docker API(2375)命令执行|docker-sock-pwn|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-docker-api-pwn)|
 |容器逃逸|挂载逃逸(特权容器)|mount-disk|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-disk)|
 |容器逃逸|Cgroup逃逸(特权容器)|mount-cgroup|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-cgroup)|
 |容器逃逸|Procfs目录挂载逃逸|mount-procfs|✔|[link](https://github.com/Xyntax/CDK/wiki/Exploit:-mount-procfs)|
@@ -143,7 +144,7 @@ cdk ps
 |ifconfig|获取网络信息|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ifconfig)|
 |vi|文本编辑|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-vi)|
 |kcurl|发包到K8s api-server|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-kcurl)|
-|dcurl|发包到Docker HTTP API|||
+|dcurl|发包到Docker HTTP API|✔|[link](https://github.com/cdk-team/CDK/wiki/Tool:-dcurl)|
 |ucurl|发包到Docker Unix Socket|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-ucurl)|
 |rcurl|发包到Docker Registry API|||
 |probe|IP/端口扫描|✔|[link](https://github.com/Xyntax/CDK/wiki/Tool:-probe)|
