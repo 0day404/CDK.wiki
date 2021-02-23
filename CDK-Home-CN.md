@@ -188,3 +188,10 @@ Bug反馈、建议以及代码提交，您的Github ID会下以下致谢列表�
 2. EDR检测对抗
 3. 条件编译
 4. 开发文档
+
+## 收录于404StarLink 2.0 - Galaxy
+![png](https://github.com/knownsec/404StarLink-Project/raw/master/logo.png)
+
+CDK 是 404Team [星链计划2.0](https://github.com/knownsec/404StarLink2.0-Galaxy)中的一环，如果对CDK有任何疑问又或是想要找小伙伴交流，可以参考星链计划的加群方式。
+
+- [https://github.com/knownsec/404StarLink2.0-Galaxy#community](https://github.com/knownsec/404StarLink2.0-Galaxy#community)
