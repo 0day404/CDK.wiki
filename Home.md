@@ -185,3 +185,12 @@ New feature or exploits:
 2. EDR defense evasion.
 3. Compile optimization.
 4. Dev docs
+
+## Events 
+
+### 404StarLink 2.0 - Galaxy
+![png](https://github.com/knownsec/404StarLink-Project/raw/master/logo.png)
+
+Project CDK is now included in 404Team [Starlink Project 2.0](https://github.com/knownsec/404StarLink2.0-Galaxy). Join the StarLink community to get in touch with CDK dev-team.
+
+- [https://github.com/knownsec/404StarLink2.0-Galaxy#community](https://github.com/knownsec/404StarLink2.0-Galaxy#community)
