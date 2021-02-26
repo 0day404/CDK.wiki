@@ -14,9 +14,7 @@ CDK is for security testing purposes only.
 
 CDK is an open-sourced container penetration toolkit, designed for offering stable exploitation in different slimmed containers without any OS dependency. It comes with useful net-tools and many powerful PoCs/EXPs helps you to escape container and takeover K8s cluster easily.
 
-Currently still under development, submit [issues](https://github.com/cdk-team/CDK/issues) or mail <i@cdxy.me> if you need any help.
-
-## Installation
+## Installation/Delivery
 
 Download latest release in https://github.com/cdk-team/CDK/releases/
 
