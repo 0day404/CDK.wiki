@@ -16,7 +16,7 @@ CDK是一款为容器环境定制的渗透测试工具，在已攻陷的容器�
 
 目前仍在施工中，欢迎 [反馈](https://github.com/Xyntax/CDK/issues) 及建议 <i@cdxy.me>。 
 
-## 下载
+## 下载/植入
 将可执行文件投递到已攻入的容器内部开始使用
 
 https://github.com/cdk-team/CDK/releases/
