@@ -197,13 +197,6 @@ Bug反馈、建议以及代码提交，您的Github ID会下以下致谢列表�
 * 新功能使用时的截图或日志。
 * 如果您在提交一个evaluate/exploit插件，请在PR的信息中加入使用文档，[文档示例](https://github.com/cdk-team/CDK/wiki/Exploit:-docker-sock-deploy)
 
-## TODO
-
-1. echo loader便于通过web RCE植入CDK
-2. EDR检测对抗
-3. 条件编译
-4. 开发文档
-
 ## 收录于404StarLink 2.0 - Galaxy
 ![png](https://github.com/knownsec/404StarLink-Project/raw/master/logo.png)
 
