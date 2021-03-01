@@ -14,8 +14,6 @@
 
 CDK是一款为容器环境定制的渗透测试工具，在已攻陷的容器内部提供零依赖的常用命令及PoC/EXP。集成Docker/K8s场景特有的 逃逸、横向移动、持久化利用方式，插件化管理。
 
-目前仍在施工中，欢迎 [反馈](https://github.com/Xyntax/CDK/issues) 及建议 <i@cdxy.me>。 
-
 ## 下载/植入
 将可执行文件投递到已攻入的容器内部开始使用
 
@@ -169,7 +167,7 @@ cdk ps
 
 首先感谢您花费时间来使CDK变得更好用👍
 
-Bug反馈、建议以及代码提交，您的Github ID会下以下致谢列表披露：
+Bug反馈、建议以及代码提交，您的Github ID会在以下致谢列表披露：
 
 * https://github.com/cdk-team/CDK/blob/main/thanks.md
 
