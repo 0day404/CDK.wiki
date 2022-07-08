@@ -3,7 +3,7 @@
 
 English | [简体中文](https://github.com/cdk-team/CDK/wiki/CDK-Home-CN)
 
-![png](https://static.cdxy.me/20201203170308_NwzGiT_Screenshot.jpeg)
+![fix image broken](https://user-images.githubusercontent.com/7868679/177925206-8d83dc95-0f2f-4d61-9a45-0d43b1b0468f.png)
 
 ## Legal Disclaimer
 
